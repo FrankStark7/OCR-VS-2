@@ -1,0 +1,110 @@
+#OCR, CD, spell_audio, spell_audio ready
+
+Gladiator's Medallion, 90, Trinket, Trinket ready
+
+# Death Knight
+Anti‑Magic Shell, 30, Shell, Shell ready
+Icebound Fortitude, 120, Icebound, Icebound ready
+Death Grip, 25, Grip, Grip ready
+Lichborne, 90, Lichborne, Lichborne ready
+Strangulate, 45, Strangulate, Strangulate ready
+Asphyxiate, 45, Asphyxiate, Asphyxiate ready
+Army of the Dead, 90, Army, Army ready
+Dark transformation, 45, Dark transform, Dark transform ready
+
+# Warlock
+
+# Rogue
+Evasion, 120, Evasion, Evasion ready
+Cloak of Shadows, 120, Cloak, Cloak ready
+Kidney Shot, 30, Kidney, Kidney ready
+Shadow Blades, 120, Shadow Blades, Shadow Blades ready
+Shadow Dance, 60, Shadow Dance, Shadow Dance ready
+Initiate Secret Technique, 30, Secret Technique, Secret Technique ready
+
+# Demon Hunter
+Metamorphosis, 120, Metamorph, Metamorph ready
+Blur, 60, Blur, Blur ready
+Darkness, 180, Darkness, Darkness ready
+Netherwalk, 120, Netherwalk, Netherwalk ready
+Imprison, 45, Imprison, Imprison ready
+Chaos Nova, 45, Chaos Nova, Chaos Nova ready
+Rain from Above, 90, Rain from Above, Rain from Above ready
+
+# Druid
+Incarnation, 180, Incarnation, Incarnation ready
+Berserk, 180, Berserk, Berserk ready
+Barkskin, 60, Barkskin, Barkskin ready
+Ironbark, 60, Ironbark, Ironbark ready
+Solar Beam, 60, Solar Beam, Solar Beam ready
+Mass entanglement, 30, Mass entanglement, Mass entanglement ready
+
+# Evoker
+Deep Breath, 60, Deep Breath, Deep Breath ready
+Rewind, 240, Rewind, Rewind ready
+Time Dilation, 90, Time Dilation, Time Dilation ready
+Emerald Communion, 180, Emerald Communion, Emerald Communion ready
+Obsidian Scales, 90O, bsidian Scales, Obsidian Scales ready
+Nullifying shroud, 16, Nullifying shroud, ,Shroud down
+
+# Hunter
+Bestial Wrath, 60, Bestial Wrath, Bestial Wrath ready
+Aspect of the Turtle, 180, Turtle, Turtle ready
+Intimidation, 60, Intimidation, Intimidation ready
+Rapid Fire, 20, Rapid Fire, Rapid Fire ready
+Binding Shot, 45, Binding Shot, Binding Shot ready
+Counter Shot, 24, Counter Shot, Counter Shot ready
+Chimaeral Sting, 60, Chimaeral Sting, Chimaeral Sting ready
+
+# Mage
+Ice Block, 240, Ice Block, Ice Block  ready
+Arcane Power, 120, Arcane Power, Arcane Power ready
+Combustion, 60, Combustion, Combustion ready
+Hyperthermia, 60, Hyperthermia
+Cold Snap, 300, Cold Snap, Cold Snap ready
+Meteor, 30, Meteor, Meteor ready
+Ray of Frost, 60, Ray of Frost, Ray of Frost ready
+
+Monk 
+Life Cocoon, 120, Cocoon, Cocoon ready
+Touch of Karma, 90, Karma, Karma ready
+Song of Chi-Ji, 30, Chi-Ji, Chi-Ji ready
+Leg Sweep, 50, Leg Sweep, Leg Sweep ready
+Escape from Reality, 45, Transcendance, Transcendance ready
+
+# Paladin
+Avenging Wrath, 30, Wings, Wings ready
+Lay on Hands, 600, Lay, Lay ready
+Divine Shield, 300, Bubble, Bubble ready
+Blessing of Protection, 300, Prot, Prot ready
+Hammer of Justice, 45, Hammer, Hammer ready
+Blessing of Sacrifice, 120, Sacrifice, Sacrifice ready
+Blessing of Sactuary, 60, Sactuary, Sactuary ready
+
+# Priest
+Dispersion, 120, Dispersion, Dispersion ready
+Psychic Scream, 30, Psychic Scream, Psychic Scream ready
+Silence, 30, Silence, Silence ready
+Pain Suppression, 120, Pain sup, Pain sup ready
+Sadow Word: Death, 10, Death, Death ready
+Phase Shift, 20, Fade, Fade ready
+Psychic Shroud applied, 15, Shroud, 
+Psychic Shroud faded, 15, Shroud down, 
+
+# Shaman
+Grounding Totem, 30, Grounding, Grounding ready
+Spirit Link Totem, 180, Spirit Link, Spirit Link ready
+Tremor Totem, 60, Tremor, Tremor ready
+Capacitor Totem, 60, Cap stun, Cap stun ready
+
+#Interrupts
+Mind Freeze, 15, Kick, Kick ready
+Kick, 15, Kick, Kick ready
+Disrupt, 15, Kick, Kick ready
+Rebuke, 15, Kick, Kick ready
+Spear Hand Strike, 15, Kick, Kick ready
+Wind Shear, 12, Kick, Kick ready
+Counterspell, 24, Kick, Kick ready
+Counter Shot, 24, Kick, Kick ready
+Quell, 20, Kick, Kick ready
+Skull Bash, 15, Kick, Kick ready
