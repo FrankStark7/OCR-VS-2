@@ -1,0 +1,8 @@
+## Interface: 110000
+## Title: AuraSpellTest
+## Notes: Test addon to inspect target auras and spell casts.
+## Author: OCR-VS-2
+## Version: 1.0.0
+## SavedVariables: AuraSpellTestDB
+
+AuraSpellTest.lua

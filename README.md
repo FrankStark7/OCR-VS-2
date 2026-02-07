@@ -135,6 +135,10 @@ Each profile saves:
 - Line parameters (LineHeight, ShiftTop, Rows)
 - Profile name
 
+## WoW Test Addon
+
+A simple World of Warcraft retail test addon is available under `wow-addon/AuraSpellTest` for checking target auras and spell casts. See the addon README for installation and usage.
+
 ## License
 
 MIT License
