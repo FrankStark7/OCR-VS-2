@@ -18,22 +18,15 @@ local function GetAuraData(unit, index, filter)
         return C_UnitAuras.GetAuraDataByIndex(unit, index, filter)
     end
 
-    local name, icon, count, debuffType, duration, expirationTime, source, isStealable,
-        nameplateShowPersonal, spellId = UnitAura(unit, index, filter)
+    local name, _, count, _, _, expirationTime, _, _, _, spellId = UnitAura(unit, index, filter)
     if not name then
         return nil
     end
 
     return {
         name = name,
-        icon = icon,
         applications = count,
-        debuffType = debuffType,
-        duration = duration,
         expirationTime = expirationTime,
-        sourceUnit = source,
-        isStealable = isStealable,
-        nameplateShowPersonal = nameplateShowPersonal,
         spellId = spellId,
     }
 end
@@ -89,11 +82,10 @@ local function ReportTargetAuras()
 end
 
 local function GetCastingInfo(unit)
-    local name, text, texture, startTimeMS, endTimeMS, isTradeSkill, castID, notInterruptible, spellId =
-        UnitCastingInfo(unit)
+    local name, _, _, startTimeMS, endTimeMS, _, _, notInterruptible, spellId = UnitCastingInfo(unit)
     local isChannel = false
     if not name then
-        name, text, texture, startTimeMS, endTimeMS, isTradeSkill, notInterruptible, spellId = UnitChannelInfo(unit)
+        name, _, _, startTimeMS, endTimeMS, _, notInterruptible, spellId = UnitChannelInfo(unit)
         if name then
             isChannel = true
         end
@@ -150,7 +142,7 @@ local function InitDB()
         AuraSpellTestDB = {}
     end
     if AuraSpellTestDB.auto == nil then
-        AuraSpellTestDB.auto = true
+        AuraSpellTestDB.auto = false
     end
 end
 
@@ -180,7 +172,7 @@ frame:RegisterEvent("UNIT_SPELLCAST_CHANNEL_START")
 frame:SetScript("OnEvent", function(_, event, unit)
     if event == "PLAYER_LOGIN" then
         InitDB()
-        Print("Loaded. Use /astest for target info; /astest auto toggles auto reporting.")
+        Print("Loaded. Use /astest for target info; /astest auto toggles auto reporting (off by default).")
         return
     end
 

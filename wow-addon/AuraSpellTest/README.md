@@ -13,4 +13,4 @@ Simple World of Warcraft retail test addon for checking whether target auras and
 - `/astest` - Print target name, current cast/channel, and auras.
 - `/astest auras` - Print only auras on the current target.
 - `/astest cast` - Print only the current target cast/channel.
-- `/astest auto` - Toggle automatic reporting on target change/cast start.
+- `/astest auto` - Toggle automatic reporting on target change/cast start (off by default).
